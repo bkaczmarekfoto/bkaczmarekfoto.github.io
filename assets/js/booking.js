@@ -25,9 +25,9 @@
     ['inne', 'Inne — opiszę w wiadomości'],
   ];
   const PACKAGES = [
-    ['mini', 'Pakiet Mini — 3 godziny (300–400 zł)'],
-    ['standard', 'Pakiet Standard — 5 godzin (500–650 zł)'],
-    ['maxi', 'Pakiet Maxi — do 8 godzin (700–850 zł)'],
+    ['mini', 'Pakiet Mini — 3 godziny (400–500 zł)'],
+    ['standard', 'Pakiet Standard — 5 godzin (600–750 zł)'],
+    ['maxi', 'Pakiet Maxi — do 8 godzin (800–950 zł)'],
     ['nie-wiem', 'Jeszcze nie wiem — proszę o radę'],
   ];
   const options = list => list.map(([v, t]) => `<option value="${v}">${t}</option>`).join('');
